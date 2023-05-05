@@ -48,3 +48,13 @@ Open the page that was built. Click on the area to the right of `WAITING` labels
     - When renderers is called, prioritize holidays.
 
 ![image](https://user-images.githubusercontent.com/111847207/235544977-a09f5573-8302-4d8e-b5bf-97256982077c.png)
+
+# Edit templates
+
+1. Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) in templates.
+   - Option:
+     1. `<% time %>` current time
+     1. `<% tomorrow %>` a link for tomorrow journal
+     1. `<% 5 days ago %>` a link for journal of 5 days ago
+     1. `<% 2 week ago %>` a link for journal of 2 weeks ago
+     1. `<% 1 month ago %>` a link for journal of 1 month ago
