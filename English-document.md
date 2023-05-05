@@ -56,5 +56,5 @@ Open the page that was built. Click on the area to the right of `WAITING` labels
      1. `<% time %>` current time
      1. `<% tomorrow %>` a link for tomorrow journal
      1. `<% 5 days ago %>` a link for journal of 5 days ago
-     1. `<% 2 week ago %>` a link for journal of 2 weeks ago
+     1. `<% 2 weeks ago %>` a link for journal of 2 weeks ago
      1. `<% 1 month ago %>` a link for journal of 1 month ago
