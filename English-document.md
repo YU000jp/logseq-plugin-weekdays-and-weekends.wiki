@@ -45,9 +45,9 @@ Open the page that was built. Click on the area to the right of `WAITING` labels
   1. Switch to Sub-Template for a week
     - On the alert day, when a Main-Template renderer is called, it is possible to switch between main and sub templates for the week.
   1. Switch to Holidays-Template
-    - On the public holiday, when any template renderer is called, it is possible to switch between main and holidays templates
+    - On the public holiday, when any template renderer is called, it is possible to switch between main and holidays templates.
   1. Private holiday (or annual leave) template
-    - On the private holiday, when any template renderer is called, it is possible to switch between main and (private-)holidays templates
+    - On the private holiday, when any template renderer is called, it is possible to switch between main and (private-)holidays templates.
 
 
 ![image](https://user-images.githubusercontent.com/111847207/235544977-a09f5573-8302-4d8e-b5bf-97256982077c.png)
