@@ -12,7 +12,7 @@
 
 2. Build templates
 
-- Open templates page or any. Execute a slash command.
+- Open templates page or any. Execute a **slash command**.
 
 `Create sample for weekdays renderer`
 
@@ -39,7 +39,7 @@ Open the page that was built. Click on the area to the right of `WAITING` labels
 
 6. Open plugin settings
 
-- By default, 2 options are turned off.
+> By default, 4 options are turned off.
 
   Options:
   1. Switch to Sub-Template for a week
