@@ -46,7 +46,7 @@
   Options:
   1. Switch to Sub-Template for a week
      - On the alert day, when a Main-Template renderer is called, it is possible to switch between main and sub templates for the week.
-  1. Switch to Holidays-Template
+  1. Switch to Holidays-Template for a day
      - On the public holiday, when any template renderer is called, it is possible to switch between main and holidays templates.
   1. Support Private holiday (or annual leave)
   1. Support Working on holidays
