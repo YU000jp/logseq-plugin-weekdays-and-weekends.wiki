@@ -1,1 +1,0 @@
-We plan to use this Wiki as a space for language-specific documents. Feel free to participate in editing.
