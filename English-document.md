@@ -1,6 +1,6 @@
 # Setup
 
-1. Edit config.edn and replace (Press [`---`] on the top right toolbar to open [`Settings`])
+1. Edit `config.edn` and replace (Press [`---`] on the top right toolbar to open [`Settings`])
 
 ```text
 :default-templates
@@ -19,9 +19,16 @@
    ![image](https://user-images.githubusercontent.com/111847207/235462948-8a18ad6e-c0e1-4839-a7b2-a4b436cfc6b3.png)
    > In the sample, 4 templates be created.
 
+### Sample renderer
+
+```
+{{renderer :Weekdays, Main-Template, Mon&Tue&Wed&Thu&Fri}}
+{{renderer :Weekdays, Weekends-Template, Sat&Sun}}
+```
+
 3. Edit Templates
 
-- Contents of templates is free spaces and open to interpretation by you.
+- Contents of templates are free spaces and open to interpretation by you.
 > By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
 
 4. Perform check
@@ -38,6 +45,18 @@
    1. A block can have a maximum of seven renderings, but if the weekdays overlap, only one of them will be executed. During runtime, the block with renderings be removed.
 
    ![image](https://user-images.githubusercontent.com/111847207/235461336-8e7db7bf-a29a-4796-8599-5ecf659b8d67.gif)
+
+### For each weekday
+
+```
+{{renderer :Weekdays, TempateName, Mon}}
+{{renderer :Weekdays, TempateName, Tue}}
+{{renderer :Weekdays, TempateName, Web}}
+{{renderer :Weekdays, TempateName, Thu}}
+{{renderer :Weekdays, TempateName, Fri}}
+{{renderer :Weekdays, TempateName, Sat}}
+{{renderer :Weekdays, TempateName, Sun}}
+```
 
 6. Open plugin settings
 
