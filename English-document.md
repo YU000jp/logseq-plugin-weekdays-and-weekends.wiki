@@ -29,12 +29,12 @@
 3. Edit Templates
 
 - Contents of templates are free spaces and open to interpretation by you.
-> By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
+  > By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
 
 4. Perform check
 
 - As usual, possible to either wait for the date to change or delete the current day's journal.
-> To delete it, right-click on the date title and select `Delete` from the context menu. Make a copy in advance, as current journal page be deleted.
+  > To delete it, right-click on the date title and select `Delete` from the context menu. Make a copy in advance, as current journal page be deleted.
 
 5. Change to specific days of the week (Option)
 
@@ -59,8 +59,7 @@
 ```
 
 6. Open plugin settings
-
-> By default, 4 options are turned off.
+  - By default, 4 options are turned off.
 
   Options:
   1. Switch to Sub-Template for a week
