@@ -19,6 +19,10 @@
    ![image](https://user-images.githubusercontent.com/111847207/235462948-8a18ad6e-c0e1-4839-a7b2-a4b436cfc6b3.png)
    > In the sample, 4 templates be created.
 
+- Demo
+
+  ![image](https://user-images.githubusercontent.com/111847207/235460001-a731d9eb-8b45-4c55-8789-d73e24bb655a.gif)
+
 ### Sample renderer
 
 ```
