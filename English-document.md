@@ -1,6 +1,6 @@
 # Setup
 
-1. Edit `config.edn` and replace (Press [`---`] on the top right toolbar to open [`Settings`])
+## Edit `config.edn` and replace (Press [`---`] on the top right toolbar to open [`Settings`])
 
 ```text
 :default-templates
@@ -10,7 +10,7 @@
    ![image](https://user-images.githubusercontent.com/111847207/235462277-dd42adda-713c-4d21-abb6-5c25e585ab2c.png)
    > Be found around the 20th line.
 
-2. Build templates
+## Build templates
 
 - Open templates page or any. Execute a **slash command**.
 
@@ -37,17 +37,17 @@
 
   ![image](https://user-images.githubusercontent.com/111847207/235460001-a731d9eb-8b45-4c55-8789-d73e24bb655a.gif)
 
-3. Edit Templates
+## Edit Templates
 
 - Contents of templates are free spaces and open to interpretation by you.
   > By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
 
-4. Perform check
+## Perform check
 
 - As usual, possible to either wait for the date to change or delete the current day's journal.
   > To delete it, right-click on the date title and select `Delete` from the context menu. Make a copy in advance, as current journal page be deleted.
 
-5. Change to specific days of the week (Option)
+## Change to specific days of the week (Option)
 
 - Open the page that has templates. Click on the area to the right of `WAITING` labels to edit the renderer.
 
@@ -56,19 +56,19 @@
 
    ![image](https://user-images.githubusercontent.com/111847207/235461336-8e7db7bf-a29a-4796-8599-5ecf659b8d67.gif)
 
-### For each weekday
+- For each weekday
 
-```
-{{renderer :Weekdays, TempateName, Mon}}
-{{renderer :Weekdays, TempateName, Tue}}
-{{renderer :Weekdays, TempateName, Web}}
-{{renderer :Weekdays, TempateName, Thu}}
-{{renderer :Weekdays, TempateName, Fri}}
-{{renderer :Weekdays, TempateName, Sat}}
-{{renderer :Weekdays, TempateName, Sun}}
-```
+  ```
+  {{renderer :Weekdays, TempateName, Mon}}
+  {{renderer :Weekdays, TempateName, Tue}}
+  {{renderer :Weekdays, TempateName, Web}}
+  {{renderer :Weekdays, TempateName, Thu}}
+  {{renderer :Weekdays, TempateName, Fri}}
+  {{renderer :Weekdays, TempateName, Sat}}
+  {{renderer :Weekdays, TempateName, Sun}}
+  ```
 
-6. Open plugin settings
+## Plugin settings
   - By default, 4 options are turned off.
 
   Options:
@@ -84,7 +84,7 @@
 
 # Edit templates
 
-1. Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) in templates.
+## Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) in templates.
    - Option:
      1. `<% time %>` current time
      1. `<% tomorrow %>` a link for tomorrow journal
