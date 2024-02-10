@@ -49,10 +49,16 @@
 
 ## Change to specific days of the week (Option)
 
-- Open the page that has templates. Click on the area to the right of `WAITING` labels to edit the renderer.
-
-   1. Specify days of week in 3 letters like `Sun` and separate them with an `&`. And possible to select `All`. This is for bundling templates together. `Sun&Mon&Tue&Web&Thu&Fri&Sat`
-   1. It is possible to replicate renderers, not limited to Main-Template and Weekends-Template. And manually change the names of 4 templates as they are just names of the templates.
+1. Open the page that has templates. Click on the area to the right of `WAITING` labels to edit the renderer.
+1. Specify days of week in 3 letters like `Sun` and separate them with an `&`. And possible to select `All`. This is for bundling templates together. `Sun&Mon&Tue&Web&Thu&Fri&Sat`
+   1. Sun => Sunday
+   2. Mon => Monday
+   3. Tue => Tuesday
+   4. Wed => Wednesday
+   5. Thu => Thursday
+   6. Fri => Friday
+   7. Sat => Saturday
+1. It is possible to replicate renderers, not limited to Main-Template and Weekends-Template. And manually change the names of 4 templates as they are just names of the templates.
 
    ![image](https://user-images.githubusercontent.com/111847207/235461336-8e7db7bf-a29a-4796-8599-5ecf659b8d67.gif)
 
@@ -81,7 +87,7 @@
 
 # Edit templates
 
-## Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) in templates.
+## Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) (Logseq built-in feature) in templates.
    - Option:
      1. `<% time %>` current time
      1. `<% tomorrow %>` a link for tomorrow journal
