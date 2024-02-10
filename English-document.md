@@ -69,18 +69,15 @@
   ```
 
 ## Plugin settings
-  - By default, 4 options are turned off.
 
-  Options:
-  1. Switch to Sub-Template for a week
+- Options
+  1. Weekly sub template
      - On the alert day, when a Main-Template renderer is called, it is possible to switch between main and sub templates for the week.
-  1. Switch to Holidays-Template for a day
+  1. Holidays-Template
      - On the public holiday, when any template renderer is called, it is possible to switch between main and holidays templates.
-  1. Support Private holiday (or annual leave)
-  1. Support Working on holidays
-
-
-![image](https://user-images.githubusercontent.com/111847207/235544977-a09f5573-8302-4d8e-b5bf-97256982077c.png)
+  1. Private holiday (or annual leave)
+  1. Working-on-Holidays
+  > By default, 4 options are turned off.
 
 # Edit templates
 
