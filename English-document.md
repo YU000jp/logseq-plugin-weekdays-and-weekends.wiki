@@ -10,7 +10,7 @@
    ![image](https://user-images.githubusercontent.com/111847207/235462277-dd42adda-713c-4d21-abb6-5c25e585ab2c.png)
    > Be found around the 20th line.
 
-## Build templates
+## Build temporary templates
 
 - Open templates page or any. Execute a **slash command**.
 
@@ -37,15 +37,17 @@
 
   ![image](https://user-images.githubusercontent.com/111847207/235460001-a731d9eb-8b45-4c55-8789-d73e24bb655a.gif)
 
-## Edit Templates
-
-- Contents of templates are free spaces and open to interpretation by you.
-  > By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
-
 ## Perform check
 
 - As usual, possible to either wait for the date to change or delete the current day's journal.
   > To delete it, right-click on the date title and select `Delete` from the context menu. Make a copy in advance, as current journal page be deleted.
+
+---
+
+# Edit Templates
+
+- Contents of templates are free spaces and open to interpretation by you.
+  > By right-clicking on the bullet, a context menu will appear, allowing you to select the color and font size.
 
 ## Change to specific days of the week (Option)
 
@@ -77,20 +79,10 @@
 ## Plugin settings
 
 - Options
+  > By default, 4 options are turned off.
   1. Weekly sub template
      - On the alert day, when a Main-Template renderer is called, it is possible to switch between main and sub templates for the week.
   1. Holidays-Template
-     - On the public holiday, when any template renderer is called, it is possible to switch between main and holidays templates.
+     - On the public holiday, when any template renderer is called, it is possible to select between main and holidays templates.
   1. Private holiday (or annual leave)
   1. Working-on-Holidays
-  > By default, 4 options are turned off.
-
-# Edit templates
-
-## Support [Dynamic Variables](https://mschmidtkorth.github.io/logseq-msk-docs/#/page/dynamic%20variables) (Logseq built-in feature) in templates.
-   - Option:
-     1. `<% time %>` current time
-     1. `<% tomorrow %>` a link for tomorrow journal
-     1. `<% 5 days ago %>` a link for journal of 5 days ago
-     1. `<% 2 weeks ago %>` a link for journal of 2 weeks ago
-     1. `<% 1 month ago %>` a link for journal of 1 month ago
